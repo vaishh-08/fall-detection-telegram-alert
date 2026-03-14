@@ -1,0 +1,20 @@
+# Temporary files
+*.tmp
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build folders
+build/
+dist/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Arduino compiled files
+*.hex
+*.elf
+*.bin
